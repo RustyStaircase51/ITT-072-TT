@@ -13,7 +13,11 @@ This database holds the following information:
   *Owner's user id of the book information*
 
 # Setup Information
-**USER**: If you wish to gain access to the database please contact me or use your issued email and password. 
+**USER**: Here's a checklist to get into the database
+  1. Get your issued email and password
+  2. Type the email and password (case-sensitive) into the corresponding boxes
+  3. Press "Log In"
+  4. Scroll Down to view current book catalog
 
 **CREATOR**: Here's a checklist to create your own Supabase database (this will not contain any information from this project):
   1. Create or Log in to your Supabase account
