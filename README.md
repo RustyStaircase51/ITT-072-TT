@@ -4,13 +4,13 @@ This project is a personal library database with read, write, delete, and edit (
 # Database Choice
 I chose to use "supabase.com" as my database. This database is free and all you need to do is create an account. This database also has more friendly UI than base PostgreSQL, making it easier to view your full table and edit it easier.
 This database holds the following information: 
-  *ISBN-13*
-  *Book Title*
-  *Author's First Name*
-  *Author's Last Name*
-  *Year Published*
-  *Read/Unread*
-  *Owner's user id of the book information*
+  - *ISBN-13*
+  - *Book Title*
+  - *Author's First Name*
+  - *Author's Last Name*
+  - *Year Published*
+  - *Read/Unread*
+  - *Owner's user id of the book information*
 
 # Setup Information
 **USER**: Here's a checklist to get into the database
