@@ -4,6 +4,6 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: "/ITT-072-TT",
+  base: "/ITT-072-TT/",
 
 })
